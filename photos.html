@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="pho.css">
+    <link rel="stylesheet" href="polaroid.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+   <canvas id="particles-canvas"></canvas>
+  
+    <header>
+        <a href="#" class="logo">Eil</a>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+        <nav id="navbar">
+            <a href="index.html">Home</a>
+            <a href="photos.html" class="active">Photos</a>
+            <a href="file.html">Files</a>
+            <a href="edu.html">Education</a>
+            <a href="fav.html">Favorites</a>
+            <a href="cont.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="photos-container">
+      
+      <!-- Card 1: Graduation Pictures -->
+      <div class="photo-card">
+        <div class="card-header">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h2>Graduation Pictures</h2>
+        </div>
+        
+        <div class="slider-wrapper">
+          <div class="slider">
+            <div class="slides" id="slides1">
+              <div class="slide"><img src="assets/grad1.jpg" alt="Graduation 1"></div>
+              <div class="slide"><img src="assets/IMG2.jpg" alt="Graduation 2"></div>
+              <div class="slide"><img src="assets/IMG3.jpeg" alt="Graduation 3"></div>
+              <div class="slide"><img src="assets/IMG4.jpeg" alt="Graduation 4"></div>
+              <div class="slide"><img src="assets/IMG5.jpeg" alt="Graduation 5"></div>
+              <div class="slide"><img src="assets/IMG6.jpeg" alt="Graduation 6"></div>
+              <div class="slide"><img src="assets/IMG7.jpg" alt="Graduation 7"></div>
+              <div class="slide"><img src="assets/IMG8.jpg" alt="Graduation 8"></div>
+              <div class="slide"><img src="assets/IMG9.jpg" alt="Graduation 9"></div>
+              <div class="slide"><img src="assets/IMG10.jpg" alt="Graduation 10"></div>
+              <div class="slide"><img src="assets/IMG11.jpg" alt="Graduation 11"></div>
+              <div class="slide"><img src="assets/IMG12.jpg" alt="Graduation 12"></div>
+              <div class="slide"><img src="assets/IMG13.jpg" alt="Graduation 13"></div>
+            </div>
+
+            <button class="btn" id="prev1">&#10094;</button>
+            <button class="btn" id="next1">&#10095;</button>
+          </div>
+          
+          <div class="dots" id="dots1"></div>
+        </div>
+      </div>
+
+      <!-- Card 2: Travel Pictures -->
+      <div class="photo-card">
+        <div class="card-header">
+          <i class="fa-solid fa-camera"></i>
+          <h2>G10</h2>
+        </div>
+        
+        <div class="slider-wrapper">
+          <div class="slider">
+            <div class="slides" id="slides2">
+              <div class="slide"><img src="assets/IMPG1.jpeg" alt="G10 Moment 1"></div>
+              <div class="slide"><img src="assets/IMPG2.jpeg" alt="G10 Moment 2"></div>
+              <div class="slide"><img src="assets/IMPG3.jpeg" alt="G10 Moment 3"></div>
+              <div class="slide"><img src="assets/IMPG4.jpeg" alt="G10 Moment 4"></div>
+              <div class="slide"><img src="assets/IMPG5.jpeg" alt="G10 Moment 5"></div>
+              <div class="slide"><img src="assets/IMPG6.jpeg" alt="G10 Moment 6"></div>
+              <div class="slide"><img src="assets/IMPG7.jpeg" alt="G10 Moment 7"></div>
+              <div class="slide"><img src="assets/IMPG8.jpeg" alt="G10 Moment 8"></div>
+              <div class="slide"><img src="assets/IMPG9.jpeg" alt="G10 Moment 9"></div>
+              <div class="slide"><img src="assets/IMPG10.jpeg" alt="G10 Moment 10"></div>
+              <div class="slide"><img src="assets/IMPG11.jpeg" alt="G10 Moment 11"></div>
+              <div class="slide"><img src="assets/IMPG12.jpeg" alt="G10 Moment 12"></div>
+              <div class="slide"><img src="assets/IMPG13.jpeg" alt="G10 Moment 13"></div>
+              <div class="slide"><img src="assets/IMPG14.jpeg" alt="G10 Moment 14"></div>
+              <div class="slide"><img src="assets/IMPG15.jpeg" alt="G10 Moment 15"></div>
+              <div class="slide"><img src="assets/IMPG16.jpeg" alt="G10 Moment 16"></div>
+              <div class="slide"><img src="assets/IMPG17.jpeg" alt="G10 Moment 17"></div>
+              <div class="slide"><img src="assets/IMPG18.jpeg" alt="G10 Moment 18"></div>
+              <div class="slide"><img src="assets/IMPG19.jpeg" alt="G10 Moment 19"></div>
+            </div>
+
+            <button class="btn" id="prev2">&#10094;</button>
+            <button class="btn" id="next2">&#10095;</button>
+          </div>
+          
+          <div class="dots" id="dots2"></div>
+        </div>
+      </div>
+      
+      <h3>===================================</h3>
+
+       <!-- Polaroid Grid Below Travel Slider -->
+<div class="polaroid-grid">
+  <div class="polaroid">
+    <img src="assets/Delulu.jpg" alt="Lake View '89">
+   <!--<div class="caption">Julie Rose</div> -->
+  </div>
+
+  <div class="polaroid">
+    <img src="assets/Chi.jpg" alt="Summer '92">
+    <!--<div class="caption">Gerard </div> -->
+  </div>
+
+  <div class="polaroid">
+    <img src="assets/Eil.jpg" alt="Nature '95">
+   <!--<div class="caption"> Eiljun </div> -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

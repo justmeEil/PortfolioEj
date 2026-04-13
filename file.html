@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="file.css" />
+  <title>Files - Portfolio</title>
+</head>
+<body>
+  
+  <canvas id="particles-canvas"></canvas>
+   
+  <header>
+    <a href="#" class="logo">Eil</a>
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+    <nav id="navbar">
+      <a href="index.html">Home</a>
+      <a href="photos.html">Photos</a>
+      <a href="files.html" class="active">Files</a>
+      <a href="edu.html">Education</a>
+      <a href="fav.html">Favorites</a>
+      <a href="cont.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="files-section">
+    <h1 class="section-title">MODULES AND PDFS</h1>
+
+    <!-- Project Structure Folder View -->
+    <div class="folder-structure">
+      
+      <!-- Main Project Folder -->
+      <div class="folder-item main-folder">
+        <i class="fa-solid fa-folder"></i>
+        <span>SUBJECT MODULES</span>
+      </div>
+
+
+      <!-- PDF Files Section -->
+      <div class="folder-item sub-folder" data-folder="pdfs">
+        <i class="fa-solid fa-folder"></i>
+        <span>COMPUTER PROGRAMING</span>
+        <i class="fa-solid fa-chevron-down toggle-icon"></i>
+      </div>
+
+      <div class="folder-content" id="pdfs-content">
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span class="textsize">PRELIM O1 COMPROG.pdf</span>
+          <a href="pdfs/HO1 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>PRELIM HO2 COMPROG.pdf</span>
+          <a href="pdfs/HO2 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>MIDTERM HO3 COMPROG.pdf</span>
+          <a href="pdfs/HO3 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>MIDTERM HO4 COMPROG.pdf</span>
+          <a href="pdfs/HO4 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>PRE-FI HO5 COMPROG.pdf</span>
+          <a href="pdfs/HO5 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="file-item">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>PRE-FI HO6 COMPROG.pdf</span>
+          <a href="pdfs/HO6 COMPROG.pdf" download class="download-icon">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

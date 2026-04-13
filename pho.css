@@ -1,0 +1,409 @@
+@import url("styles.css");
+
+/* Photos Container */
+.photos-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 120px 5% 60px;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+/* Photo Card - Landscape Style */
+.photo-card {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(183, 75, 75, 0.2);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease backwards;
+}
+
+.photo-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.photo-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(183, 75, 75, 0.3);
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  background: rgba(183, 75, 75, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-header i {
+  font-size: 1.5rem;
+  color: #b74b4b;
+}
+
+.card-header h2 {
+  font-size: 1.5rem;
+  color: white;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Slider Wrapper */
+.slider-wrapper {
+  padding: 1.5rem;
+}
+
+/* Slider - Landscape Fixed Height */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  background: #000;
+}
+
+.slides {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Navigation Buttons */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(183, 75, 75, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  background: rgba(183, 75, 75, 1);
+  transform: translateY(-50%) scale(1.1);
+}
+
+#prev1, #prev2 { 
+  left: 10px; 
+}
+
+#next1, #next2 { 
+  right: 10px; 
+}
+
+/* Dots Navigation */
+.dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 1rem;
+  padding: 0.5rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot:hover {
+  background: rgba(183, 75, 75, 0.6);
+}
+
+.dot.active {
+  background: #b74b4b;
+  width: 30px;
+  border-radius: 10px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { 
+    transform: scale(1); 
+    opacity: 1; 
+  }
+  50% { 
+    transform: scale(1.1); 
+    opacity: 0.8; 
+  }
+}
+
+/* ============================= */
+/* 📸 POLAROID GALLERY SECTION */
+/* ============================= */
+
+.polaroid-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 2rem;
+  justify-items: center;
+}
+
+.polaroid {
+  background: #fff;
+  color: #000;
+  border-radius: 50%;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  width: 50vw;
+  max-width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: scale(1.05);
+}
+
+.polaroid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.caption {
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* ============================= */
+/* 📱 RESPONSIVE DESIGN UPDATES */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .photos-container {
+    padding: 110px 4% 50px;
+  }
+
+  .slider {
+    height: 300px;
+  }
+
+  .card-header h2 {
+    font-size: 1.3rem;
+  }
+
+  /* Polaroid Grid for Tablets */
+  .polaroid-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .polaroid {
+    max-width: 300px;
+  }
+}
+
+/* Mobile Landscape & Small Tablets */
+@media (max-width: 768px) {
+  .photos-container {
+    padding: 100px 3% 40px;
+    gap: 1.5rem;
+  }
+
+  .photo-card {
+    max-width: 100%;
+  }
+
+  .card-header {
+    padding: 1.2rem 1.5rem;
+  }
+
+  .card-header i {
+    font-size: 1.3rem;
+  }
+
+  .card-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .slider-wrapper {
+    padding: 1rem;
+  }
+
+  .slider {
+    height: 250px;
+  }
+
+  .btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .dot.active {
+    width: 24px;
+  }
+
+  /* Polaroid Grid for Mobile Landscape */
+  .polaroid-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    padding: 1rem;
+  }
+
+  .polaroid {
+    max-width: 90%;
+  }
+
+  .polaroid img {
+    height: 180px;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+  .photos-container {
+    padding: 90px 2% 30px;
+    gap: 1.2rem;
+  }
+
+  .card-header {
+    padding: 1rem 1.2rem;
+  }
+
+  .card-header i {
+    font-size: 1.1rem;
+  }
+
+  .card-header h2 {
+    font-size: 1rem;
+  }
+
+  .slider-wrapper {
+    padding: 0.8rem;
+  }
+
+  .slider {
+    height: 200px;
+  }
+
+  .btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  #prev1, #prev2 { 
+    left: 5px; 
+  }
+
+  #next1, #next2 { 
+    right: 5px; 
+  }
+
+  .dots {
+    gap: 6px;
+    margin-top: 0.8rem;
+  }
+
+  .dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .dot.active {
+    width: 20px;
+  }
+
+  /* Polaroid Grid for Mobile Portrait */
+  .polaroid-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+
+  .polaroid {
+    max-width: 95%;
+  }
+
+  .polaroid img {
+    height: 160px;
+  }
+}
+
+/* Very Small Screens */
+@media (max-width: 360px) {
+  .slider {
+    height: 180px;
+  }
+
+  .card-header h2 {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    width: 30px;
+    height: 30px;
+    font-size: 0.9rem;
+  }
+
+  /* Polaroid Grid for Very Small Screens */
+  .polaroid img {
+    height: 140px;
+  }
+}
